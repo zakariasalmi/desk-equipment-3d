@@ -1,0 +1,69 @@
+.equipment-modal {
+  max-width: 600px;
+}
+
+.form textarea {
+  width: 100%;
+  min-height: 80px;
+  padding: var(--spacing-sm) var(--spacing-md);
+  background: var(--bg-secondary);
+  color: var(--text-primary);
+  border: 1px solid var(--border-color);
+  border-radius: var(--radius-md);
+  font-family: inherit;
+  font-size: 0.95rem;
+  resize: vertical;
+  transition: all 0.3s ease;
+}
+
+.form textarea:focus {
+  outline: none;
+  border-color: var(--primary-color);
+  box-shadow: 0 0 0 3px rgba(74, 144, 226, 0.2);
+}
+
+.form-actions {
+  display: flex;
+  gap: var(--spacing-md);
+  justify-content: space-between;
+}
+
+.form-actions .btn-danger {
+  margin-right: auto;
+}
+
+.btn-delete-small {
+  background: transparent;
+  color: var(--danger-color);
+  border: none;
+  padding: var(--spacing-xs);
+  cursor: pointer;
+  font-size: 1rem;
+  transition: all 0.2s ease;
+  border-radius: var(--radius-sm);
+}
+
+.btn-delete-small:hover {
+  background: rgba(231, 76, 60, 0.1);
+  transform: scale(1.1);
+}
+
+@media (max-width: 768px) {
+  .equipment-modal {
+    max-width: 100%;
+    margin: var(--spacing-sm);
+  }
+
+  .form-actions {
+    flex-direction: column-reverse;
+  }
+
+  .form-actions .btn-danger {
+    margin-right: 0;
+    order: -1;
+  }
+
+  .form-actions button {
+    width: 100%;
+  }
+}

@@ -1,0 +1,75 @@
+{
+  "desks": [
+    {
+      "agentId": "A1",
+      "agentName": "Zakaria Salmi",
+      "deskType": "desktop",
+      "id": "rvmRiMciW1E",
+      "createdAt": "2026-12-11T11:35:46.737Z"
+    },
+    {
+      "agentId": "A02",
+      "agentName": "Mohammed",
+      "deskType": "all-in-one",
+      "id": "5y3qapJr5C4",
+      "createdAt": "2026-12-11T13:50:23.290Z"
+    }
+  ],
+  "equipment": [
+    {
+      "deskId": "rvmRiMciW1E",
+      "componentType": "screen",
+      "brand": "DELL",
+      "model": "2018",
+      "serialNumber": "SN45129",
+      "notes": "",
+      "id": "XaB8oCKH5G4"
+    },
+    {
+      "deskId": "rvmRiMciW1E",
+      "componentType": "unit",
+      "brand": "DELL",
+      "model": "2018",
+      "serialNumber": "SD55",
+      "notes": "",
+      "id": "eg8p_BPw6bY"
+    },
+    {
+      "deskId": "rvmRiMciW1E",
+      "componentType": "keyboard",
+      "brand": "DELL",
+      "model": "2018",
+      "serialNumber": "sdzzz",
+      "notes": "",
+      "id": "1xwzqBFZTh0"
+    },
+    {
+      "deskId": "rvmRiMciW1E",
+      "componentType": "mouse",
+      "brand": "hp",
+      "model": "2026",
+      "serialNumber": "226",
+      "notes": "",
+      "id": "xTpHRoVUzJs"
+    },
+    {
+      "deskId": "rvmRiMciW1E",
+      "componentType": "headset",
+      "brand": "jabra evolve",
+      "model": "2020",
+      "serialNumber": "00214452",
+      "notes": "",
+      "id": "aG7AFpCSINE"
+    },
+    {
+      "deskId": "rvmRiMciW1E",
+      "componentType": "chair",
+      "brand": "ch",
+      "model": "2021",
+      "serialNumber": "1",
+      "notes": "",
+      "id": "djtpV5qzol4"
+    }
+  ],
+  "$schema": "./node_modules/json-server/schema.json"
+}
